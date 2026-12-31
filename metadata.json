@@ -1,0 +1,6 @@
+{
+  "name": "Auvane, designer hearing aids",
+  "description": "Pearl ceramic hearing aids. Scroll to take them out of their case, turn them and open them.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

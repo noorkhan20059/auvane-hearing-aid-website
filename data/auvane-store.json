@@ -1,0 +1,73 @@
+{
+  "users": [],
+  "products": [
+    {
+      "id": "auv-one-pearl",
+      "slug": "auvane-one-pearl",
+      "name": "Auvane One",
+      "subtitle": "Pearl Ceramic · Pair & Charging Case",
+      "description": "Hand-finished pearl ceramic behind-the-ear shells joined by a champagne steel seam. Precision acoustic core tuned for natural conversation and quiet comfort all day.",
+      "price": 1290,
+      "compareAtPrice": 1490,
+      "finish": "pearl",
+      "finishLabel": "Pearl Ceramic",
+      "batteryHours": 26,
+      "weightGrams": 2.4,
+      "stock": 28,
+      "featured": true,
+      "active": true,
+      "highlights": [
+        "Pearl ceramic shell with champagne steel seam",
+        "26 h battery plus 4 full charges in the case",
+        "Intuitive 3-zone touch control (Volume, Mode, Link)",
+        "Rain & sweat proof · iOS & Android compatible"
+      ]
+    },
+    {
+      "id": "auv-one-champagne",
+      "slug": "auvane-one-champagne",
+      "name": "Auvane Atelier",
+      "subtitle": "Champagne Ceramic · Collector Edition",
+      "description": "Warm metallic champagne finish with brushed copper internal disc stack and priority acoustic tuning for music, live rooms, and effortless café clarity.",
+      "price": 1590,
+      "compareAtPrice": 1790,
+      "finish": "champagne",
+      "finishLabel": "Champagne Bronze",
+      "batteryHours": 26,
+      "weightGrams": 2.4,
+      "stock": 16,
+      "featured": true,
+      "active": true,
+      "highlights": [
+        "Limited champagne finish & engraved steel hinge",
+        "Studio-calibrated clarity core with warm copper veins",
+        "Three adaptive room modes: Room, Café, Music",
+        "Includes matching hard shell charging case"
+      ]
+    },
+    {
+      "id": "auv-one-obsidian",
+      "slug": "auvane-one-obsidian",
+      "name": "Auvane Noir",
+      "subtitle": "Espresso Obsidian · Discreet Edition",
+      "description": "Deep matte espresso ceramic built to vanish effortlessly behind the ear, pairing skin-toned acoustic wire with our lightest silicone ear buds.",
+      "price": 1390,
+      "finish": "obsidian",
+      "finishLabel": "Espresso Obsidian",
+      "batteryHours": 26,
+      "weightGrams": 2.4,
+      "stock": 22,
+      "featured": false,
+      "active": true,
+      "highlights": [
+        "Low-sheen espresso ceramic body",
+        "Ultra-thin flexible wire & 3-step silicone buds",
+        "Instant dual-ear call & audio streaming",
+        "2.4 g featherweight balanced profile"
+      ]
+    }
+  ],
+  "orders": [],
+  "sessions": [],
+  "adminCredentialHash": null
+}
